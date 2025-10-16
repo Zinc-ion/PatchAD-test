@@ -30,7 +30,7 @@ class Logger(object):
 data_pth = r'/share/home/202220143416/time_series_data/dc_detector/'
 
 args = argparse.ArgumentParser()
-args.add_argument("--data_name", required=False, default='MSL', type=str)
+args.add_argument("--data_name", required=False, default='NET', type=str)
 args.add_argument("--data_path", required=False, default=data_pth, type=str)
 
 args.add_argument("--device", required=False, default='cuda', type=str)
@@ -114,7 +114,6 @@ def main(params):
     elif params['mode'] == 'plot':
         print('========Plot========')
         solver.test(1)
-
     return solver
 
 
